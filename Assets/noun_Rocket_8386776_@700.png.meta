@@ -1,0 +1,949 @@
+fileFormatVersion: 2
+guid: ec4432414be6c4142a7603728f9b04bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1759411076716313740
+    second: noun_Rocket_8386776_@700_0
+  - first:
+      213: 1691674176562420506
+    second: noun_Rocket_8386776_@700_1
+  - first:
+      213: 7028838051638813614
+    second: noun_Rocket_8386776_@700_2
+  - first:
+      213: 6837219938671335376
+    second: noun_Rocket_8386776_@700_3
+  - first:
+      213: 1097900443286952891
+    second: noun_Rocket_8386776_@700_4
+  - first:
+      213: -6360804045921634589
+    second: noun_Rocket_8386776_@700_5
+  - first:
+      213: -1812368738343031073
+    second: noun_Rocket_8386776_@700_6
+  - first:
+      213: -6865517499190655424
+    second: noun_Rocket_8386776_@700_7
+  - first:
+      213: -3300783444065063687
+    second: noun_Rocket_8386776_@700_8
+  - first:
+      213: 1490505810706702637
+    second: noun_Rocket_8386776_@700_9
+  - first:
+      213: -429591079066621317
+    second: noun_Rocket_8386776_@700_10
+  - first:
+      213: 4659077150433567265
+    second: noun_Rocket_8386776_@700_11
+  - first:
+      213: 5344815464430642866
+    second: noun_Rocket_8386776_@700_12
+  - first:
+      213: -7083479435555852877
+    second: noun_Rocket_8386776_@700_13
+  - first:
+      213: 6635120950796416944
+    second: noun_Rocket_8386776_@700_14
+  - first:
+      213: 2250964545835142907
+    second: noun_Rocket_8386776_@700_15
+  - first:
+      213: 6383487951414662543
+    second: noun_Rocket_8386776_@700_16
+  - first:
+      213: 4333261874096490903
+    second: noun_Rocket_8386776_@700_17
+  - first:
+      213: 7293101575545283562
+    second: noun_Rocket_8386776_@700_18
+  - first:
+      213: -949187102942133570
+    second: noun_Rocket_8386776_@700_19
+  - first:
+      213: 736637151947440810
+    second: noun_Rocket_8386776_@700_20
+  - first:
+      213: -7916778569378499486
+    second: noun_Rocket_8386776_@700_21
+  - first:
+      213: 7561187116396071970
+    second: noun_Rocket_8386776_@700_22
+  - first:
+      213: 2769894729271474481
+    second: noun_Rocket_8386776_@700_23
+  - first:
+      213: -1016264056526769303
+    second: noun_Rocket_8386776_@700_24
+  - first:
+      213: 1542328384562631852
+    second: noun_Rocket_8386776_@700_25
+  - first:
+      213: -5464131128455398051
+    second: noun_Rocket_8386776_@700_26
+  - first:
+      213: -7365742118005924490
+    second: noun_Rocket_8386776_@700_27
+  - first:
+      213: 4753171421583784316
+    second: noun_Rocket_8386776_@700_28
+  - first:
+      213: 928023403195937691
+    second: noun_Rocket_8386776_@700_29
+  - first:
+      213: -914498096741748626
+    second: noun_Rocket_8386776_@700_30
+  - first:
+      213: 4184225894216399212
+    second: noun_Rocket_8386776_@700_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_0
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 114
+        width: 572
+        height: 572
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 473cf6e82f05597e0800000000000000
+      internalID: -1759411076716313740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_1
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 68
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1b54b163b80a7710800000000000000
+      internalID: 1691674176562420506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_2
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 68
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea32ea3b7f27b8160800000000000000
+      internalID: 7028838051638813614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_3
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 67
+        width: 27
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d719bf1f4fa2ee50800000000000000
+      internalID: 6837219938671335376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_4
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 68
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbdcd0e2a68c3f00800000000000000
+      internalID: 1097900443286952891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_5
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 67
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e639f4db62e9b7a0800000000000000
+      internalID: -6360804045921634589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_6
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 67
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde6a0d1c3c29d6e0800000000000000
+      internalID: -1812368738343031073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_7
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 63
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0464385a538c8b0a0800000000000000
+      internalID: -6865517499190655424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_8
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 68
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fce20822f24132d0800000000000000
+      internalID: -3300783444065063687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_9
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 68
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2124d643275fa410800000000000000
+      internalID: 1490505810706702637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_10
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 67
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7aae8d8039c90af0800000000000000
+      internalID: -429591079066621317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_11
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 67
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1226bb4cbfd58a040800000000000000
+      internalID: 4659077150433567265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_12
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 67
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6276bc8599c2a40800000000000000
+      internalID: 5344815464430642866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_13
+      rect:
+        serializedVersion: 2
+        x: 253
+        y: 68
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bda8e5bbfc62bd90800000000000000
+      internalID: -7083479435555852877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_14
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 68
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b7f8f1b95fa41c50800000000000000
+      internalID: 6635120950796416944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_15
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 67
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe808c04580d3f10800000000000000
+      internalID: 2250964545835142907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_16
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 68
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f859e0c7874b69850800000000000000
+      internalID: 6383487951414662543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_17
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 67
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 799c34447b6d22c30800000000000000
+      internalID: 4333261874096490903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_18
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 43
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae3e7311e3d463560800000000000000
+      internalID: 7293101575545283562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_19
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 43
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb280cfdb5fc3d2f0800000000000000
+      internalID: -949187102942133570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_20
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 42
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa2ce2a369f093a00800000000000000
+      internalID: 736637151947440810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_21
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 42
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 264f4c606d3f12290800000000000000
+      internalID: -7916778569378499486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_22
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 43
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c4c091f9bbee860800000000000000
+      internalID: 7561187116396071970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_23
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 42
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139f37ba494a07620800000000000000
+      internalID: 2769894729271474481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_24
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 42
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96379b8993185e1f0800000000000000
+      internalID: -1016264056526769303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_25
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 42
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca49bd08e73776510800000000000000
+      internalID: 1542328384562631852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_26
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 42
+        width: 17
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5df24a50b18b24b0800000000000000
+      internalID: -5464131128455398051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_27
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 43
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67d9f1da190a7c990800000000000000
+      internalID: -7365742118005924490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_28
+      rect:
+        serializedVersion: 2
+        x: 197
+        y: 42
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c793a0c7938a6f140800000000000000
+      internalID: 4753171421583784316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_29
+      rect:
+        serializedVersion: 2
+        x: 209
+        y: 38
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b933eba4e5001ec00800000000000000
+      internalID: 928023403195937691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_30
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 42
+        width: 28
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e60ffe383dc0f43f0800000000000000
+      internalID: -914498096741748626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: noun_Rocket_8386776_@700_31
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 43
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6972c4284b511a30800000000000000
+      internalID: 4184225894216399212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      noun_Rocket_8386776_@700_0: -1759411076716313740
+      noun_Rocket_8386776_@700_1: 1691674176562420506
+      noun_Rocket_8386776_@700_10: -429591079066621317
+      noun_Rocket_8386776_@700_11: 4659077150433567265
+      noun_Rocket_8386776_@700_12: 5344815464430642866
+      noun_Rocket_8386776_@700_13: -7083479435555852877
+      noun_Rocket_8386776_@700_14: 6635120950796416944
+      noun_Rocket_8386776_@700_15: 2250964545835142907
+      noun_Rocket_8386776_@700_16: 6383487951414662543
+      noun_Rocket_8386776_@700_17: 4333261874096490903
+      noun_Rocket_8386776_@700_18: 7293101575545283562
+      noun_Rocket_8386776_@700_19: -949187102942133570
+      noun_Rocket_8386776_@700_2: 7028838051638813614
+      noun_Rocket_8386776_@700_20: 736637151947440810
+      noun_Rocket_8386776_@700_21: -7916778569378499486
+      noun_Rocket_8386776_@700_22: 7561187116396071970
+      noun_Rocket_8386776_@700_23: 2769894729271474481
+      noun_Rocket_8386776_@700_24: -1016264056526769303
+      noun_Rocket_8386776_@700_25: 1542328384562631852
+      noun_Rocket_8386776_@700_26: -5464131128455398051
+      noun_Rocket_8386776_@700_27: -7365742118005924490
+      noun_Rocket_8386776_@700_28: 4753171421583784316
+      noun_Rocket_8386776_@700_29: 928023403195937691
+      noun_Rocket_8386776_@700_3: 6837219938671335376
+      noun_Rocket_8386776_@700_30: -914498096741748626
+      noun_Rocket_8386776_@700_31: 4184225894216399212
+      noun_Rocket_8386776_@700_4: 1097900443286952891
+      noun_Rocket_8386776_@700_5: -6360804045921634589
+      noun_Rocket_8386776_@700_6: -1812368738343031073
+      noun_Rocket_8386776_@700_7: -6865517499190655424
+      noun_Rocket_8386776_@700_8: -3300783444065063687
+      noun_Rocket_8386776_@700_9: 1490505810706702637
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
