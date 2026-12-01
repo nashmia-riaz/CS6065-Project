@@ -49,15 +49,9 @@
 			Varyings vert (Attributes v)
 			{
 				Varyings o;
-				o.vertex = TransformObjectToHClip(v.vertex);
-
-#if !UNITY_UV_STARTS_AT_TOP
-				if(_BackgroundTexture_TexelSize.y < 0)
-					o.grabPos.y = 1.0 - o.grabPos.y;
-#endif
+				o.vertex = TransformObjectToHClip(v.vertex.xyz);
 				o.uv = v.uv;
 				o.uv2 = v.uv2;
-
 				return o;
 			}
 
