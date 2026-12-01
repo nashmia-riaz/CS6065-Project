@@ -27,6 +27,7 @@ public class GameManager : MonoBehaviour
 
     Vector3 previousPlayerPos = Vector3.zero;
     //string url = "martygames.com/?UID=0002";
+    string userID = "";
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -41,10 +42,11 @@ public class GameManager : MonoBehaviour
 
         GameAnalytics.Initialize();
 
-        string userID = GetUrlParameter("UID");
+        userID = GetUrlParameter("UID");
         if (userID == "") {
             Debug.LogError("NO USER ID FOUND IN URL");
-            return; }
+            return; 
+        }
         if (IsUserIdEven(userID))
         {
             GameObject[] POIs = GameObject.FindGameObjectsWithTag("POIs");
@@ -107,23 +109,17 @@ public class GameManager : MonoBehaviour
     {
         Vector3 pos = player.position;
 
-        string eventId = $"Player:Position:{UnityEngine.SceneManagement.SceneManager.GetActiveScene().name}";
+        string eventId = $"Player:{userID}:Position:";
         int x = Mathf.RoundToInt(pos.x);
         int y = Mathf.RoundToInt(pos.y);
         
 
-        GameAnalytics.NewDesignEvent(eventId+$":{x}:{y}");
+        GameAnalytics.NewDesignEvent(eventId+$":x:{x}:y:{y}");
     }
 
     public void OnInteractPOI(GameObject POI)
     {
-        GameAnalytics.NewDesignEvent($"POIInteraction",
-            new System.Collections.Generic.Dictionary<string, object>
-            {
-                { "timer", timer },
-                { "POI", POI.transform.name }
-            }
-        );
+        GameAnalytics.NewDesignEvent($"POIInteraction:Player:{userID}:timer:{timer}:POI:{POI.transform.name}");
     }
 
     // Update is called once per frame
