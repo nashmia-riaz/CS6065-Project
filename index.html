@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Study: Consent</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <p class="progress">Step 1 of 5: Information and consent</p>
+    <h1>Exploration in a 2D Platformer</h1>
+
+    <!-- EDIT: adjust this information sheet to match your ethics approval. -->
+    <h2>What is this study about?</h2>
+    <p>This study is part of a class project in Human-Computer Interaction. It looks at how people play a short 2D platformer game.</p>
+
+    <h2>What will I do?</h2>
+    <p>You will answer a short questionnaire about yourself and your play preferences, play a game for about 5 minutes, and then answer a short questionnaire about how the game felt. The whole session takes about 10 to 15 minutes.</p>
+
+    <h2>What data is collected?</h2>
+    <p>Your questionnaire answers and your in-game movement (position and time). You get a random participant number. We do not collect your name, email or any other information that identifies you.</p>
+
+    <h2>Your rights</h2>
+    <p>Taking part is voluntary. You can stop at any time by closing the page. If you want your data removed later, email <span id="contact"></span> with the participant number shown at the end of the study.</p>
+
+    <form id="consent-form">
+      <fieldset>
+        <legend>Please confirm each statement</legend>
+        <label class="choice"><input type="checkbox" name="c_info" required /> I have read and understood the information above.</label>
+        <label class="choice"><input type="checkbox" name="c_voluntary" required /> I understand that taking part is voluntary and I can stop at any time.</label>
+        <label class="choice"><input type="checkbox" name="c_data" required /> I agree to my anonymous answers and gameplay data being stored and used for this project.</label>
+        <label class="choice"><input type="checkbox" name="c_age" required /> I am 18 years of age or older.</label>
+      </fieldset>
+    </form>
+
+    <div class="actions">
+      <button id="agree-btn">I agree, start the study</button>
+      <button id="decline-btn" class="secondary">I do not agree</button>
+    </div>
+    <p id="status" class="status"></p>
+  </main>
+
+  <script type="module" src="consent.js"></script>
+</body>
+</html>

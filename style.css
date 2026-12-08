@@ -1,0 +1,78 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1f2328;
+  line-height: 1.5;
+}
+
+main {
+  max-width: 760px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+h1 { margin-top: 0; font-size: 1.6rem; }
+h2 { font-size: 1.15rem; margin-top: 1.5rem; }
+
+.progress { color: #6b7280; font-size: 0.9rem; margin-bottom: 0.5rem; }
+.instructions { background: #f0f4ff; border-left: 4px solid #4f6bed; padding: 0.75rem 1rem; border-radius: 4px; }
+
+fieldset {
+  border: 1px solid #e3e5e8;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 0 0 1rem;
+}
+fieldset.missing { border-color: #d93025; background: #fff6f5; }
+legend { font-weight: 600; padding: 0 0.25rem; }
+
+/* Likert */
+.likert-scale { display: grid; gap: 0.4rem; margin-top: 0.5rem; }
+.likert-option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #4b5563;
+  cursor: pointer;
+  padding: 0.4rem 0.2rem;
+  border-radius: 6px;
+}
+.likert-option:hover { background: #f3f4f6; }
+.likert-option input { width: 1.2rem; height: 1.2rem; margin-bottom: 0.3rem; cursor: pointer; }
+
+/* Single-choice and checkbox lists */
+.choice { display: block; padding: 0.3rem 0; cursor: pointer; }
+.choice input { margin-right: 0.5rem; }
+
+button {
+  font: inherit;
+  font-weight: 600;
+  padding: 0.7rem 1.6rem;
+  border: none;
+  border-radius: 6px;
+  background: #4f6bed;
+  color: #fff;
+  cursor: pointer;
+}
+button:disabled { background: #9aa5d8; cursor: not-allowed; }
+button.secondary { background: #e5e7eb; color: #1f2328; }
+
+.actions { display: flex; gap: 0.75rem; flex-wrap: wrap; margin-top: 1.5rem; }
+
+.status { margin-top: 1rem; min-height: 1.2rem; }
+.status.error { color: #d93025; font-weight: 600; }
+
+.code { font-family: ui-monospace, monospace; font-size: 1.3rem; font-weight: 700; }
+
+@media (max-width: 600px) {
+  main { margin: 0; padding: 1.2rem; border-radius: 0; }
+  .likert-option { font-size: 0.68rem; }
+}

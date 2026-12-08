@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Participants can write their own document but never read, list or delete data.
+    match /participants/{uid} {
+      allow create, update: if uid.matches('^[0-9]+$')
+                            && request.resource.data.uid == uid;
+      allow read, delete: if false;
+    }
+
+    // Everything else is locked.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
