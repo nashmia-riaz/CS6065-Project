@@ -131,20 +131,23 @@ public class GameManager : MonoBehaviour
     {
         timer += Time.deltaTime;
 
-        if(timer - previousTime > 3 && Vector3.Distance(previousPlayerPos, player.transform.position) > 1f)
+        if(timer - previousTime > 1 && Vector3.Distance(previousPlayerPos, player.transform.position) > 3f)
         {
             SendPlayerPosition();
             previousTime = timer;
+            previousPlayerPos = player.transform.position;
         }
 
-        previousPlayerPos = player.transform.position;
     }
 
+    [SerializeField]
+    GameObject endPanel;
     public void OnInteractShip()
     {
         //check remaining time
         if(timer > totalTime)
         {
+            endPanel.SetActive(true);
             GameAnalytics.NewDesignEvent($"EndGame:" + timer);
         }
         else
