@@ -2,7 +2,7 @@ using TMPro;
 using UnityEngine;
 using GameAnalyticsSDK;
 using System.Text.RegularExpressions;
-using System;
+using System.Collections.Generic;
 
 public class GameManager : MonoBehaviour
 {
@@ -42,7 +42,7 @@ public class GameManager : MonoBehaviour
 
         GameAnalytics.Initialize();
 
-        userID = GetUrlParameter("UID");
+        userID = GetUrlParameter("uid");
         if (userID == "") {
             Debug.LogError("NO USER ID FOUND IN URL");
             return; 
@@ -109,17 +109,30 @@ public class GameManager : MonoBehaviour
     {
         Vector3 pos = player.position;
 
-        string eventId = $"Player:{userID}:Position:";
-        int x = Mathf.RoundToInt(pos.x);
-        int y = Mathf.RoundToInt(pos.y);
-        
+        string eventId = $"PlayerPosition";
+        var fields = new Dictionary<string, object>
+        {
+            { "userID", userID },
+            { "x", Mathf.RoundToInt(pos.x) },
+            { "y", Mathf.RoundToInt(pos.y) },
+            { "time", Mathf.Round(Time.timeSinceLevelLoad * 10f) / 10f } 
+        };
 
-        GameAnalytics.NewDesignEvent(eventId+$":x:{x}:y:{y}");
+
+        GameAnalytics.NewDesignEvent(eventId, fields);
     }
 
     public void OnInteractPOI(GameObject POI)
     {
-        GameAnalytics.NewDesignEvent($"POIInteraction:Player:{userID}:timer:{timer}:POI:{POI.transform.name}");
+        var fields = new Dictionary<string, object>
+        {
+            { "userID", userID },
+            { "POI", POI.transform.name },
+            { "time", Mathf.Round(Time.timeSinceLevelLoad * 10f) / 10f } 
+        };
+
+
+        GameAnalytics.NewDesignEvent("POIInteraction", fields);
     }
 
     // Update is called once per frame

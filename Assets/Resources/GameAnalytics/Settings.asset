@@ -9,7 +9,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 766675a54e848cc4b85fb2b54d4c81b3, type: 3}
+  m_Script: {fileID: 11500000, guid: 6f78192cec1344d83a177ac5e6139ab3, type: 3}
   m_Name: Settings
   m_EditorClassIdentifier: Assembly-CSharp::GameAnalyticsSDK.Setup.Settings
   gameKey:
@@ -31,7 +31,7 @@ MonoBehaviour:
   NewVersion: 
   Changes: 
   StudioName: 
-  GameName: 2D Game Kit
+  GameName: 
   EmailGA: 
   InfoLogEditor: 1
   InfoLogBuild: 1
