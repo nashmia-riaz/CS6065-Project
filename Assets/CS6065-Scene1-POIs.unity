@@ -14408,7 +14408,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 83195de1df5be3244a0825cd4da29b22, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  totalTime: 120
+  totalTime: 180
   timer: 0
   comeBackLaterMessageCanvas: {fileID: 828119774}
   comeBackLaterMessageText: {fileID: 1446925213}

@@ -46,6 +46,7 @@ public class GameManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        Debug.Log("GameManagers in scene: " + FindObjectsByType<GameManager>(FindObjectsSortMode.None).Length);
         if (disablePOIs)
         {
             GameObject[] POIs = GameObject.FindGameObjectsWithTag("POIs");
@@ -146,6 +147,7 @@ public class GameManager : MonoBehaviour
 
     public void OnInteractPOI(GameObject POI)
     {
+        Debug.Log("intearction " + POI.transform.name);
         LogInteraction(POI.transform.name, "POIInteraction");
     }
 
