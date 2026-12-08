@@ -37,5 +37,5 @@ export const STUDY = {
 
   // Contact shown on the consent and thank-you pages.
   researcherName: "Nashmia Riaz",
-  researcherEmail: "your.email@university.edu",
+  researcherEmail: "nashmia.riaz@unb.ca",
 };
