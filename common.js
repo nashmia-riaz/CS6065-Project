@@ -5,6 +5,7 @@ import {
   doc,
   setDoc,
   serverTimestamp,
+  runTransaction,
 } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
 import { FIREBASE_CONFIG, STUDY } from "./config.js";
 
@@ -45,10 +46,33 @@ export function padId(n) {
   return String(n).padStart(STUDY.idDigits, "0");
 }
 
-// PLACEHOLDER: replace with the Firestore counter later.
-// Must return a zero-padded numeric string, e.g. "007".
+// Gives up after `ms` so a bad config shows an error instead of hanging on "Saving...".
+function withTimeout(promise, ms = 15000) {
+  const timeout = new Promise((_, reject) =>
+    setTimeout(() => reject(new Error("Firestore request timed out - check config.js and the Firestore rules")), ms)
+  );
+  return Promise.race([promise, timeout]);
+}
+
+// Assigns the next participant number from the Firestore counter at meta/counter.
+// First participant gets "001", the second "002", and so on.
+// The transaction makes sure two people starting at the same time never get the same number.
 export async function assignUserId() {
-  const n = Math.floor(Math.random() * 999) + 1; // 1..999, collisions possible: testing only
+  if (STUDY.testMode) {
+    const n = Math.floor(Math.random() * 999) + 1; // test mode: no Firebase, random number
+    console.log(`[TEST MODE] Random uid ${padId(n)} (real study uses the Firestore counter)`);
+    return padId(n);
+  }
+
+  const counterRef = doc(db, "meta", "counter");
+  const n = await withTimeout(
+    runTransaction(db, async (tx) => {
+      const snap = await tx.get(counterRef);
+      const next = snap.exists() ? snap.data().count + 1 : 1;
+      tx.set(counterRef, { count: next });
+      return next;
+    })
+  );
   return padId(n);
 }
 
@@ -81,7 +105,6 @@ export async function saveSection(uid, section, data) {
     return;
   }
 
-  // If the config is wrong, Firestore keeps retrying silently; give up after 15 s and show an error instead.
   const write = setDoc(
     doc(db, STUDY.collection, uid),
     {
@@ -92,10 +115,7 @@ export async function saveSection(uid, section, data) {
     },
     { merge: true }
   );
-  const timeout = new Promise((_, reject) =>
-    setTimeout(() => reject(new Error("Firestore write timed out - check config.js and the Firestore rules")), 15000)
-  );
-  await Promise.race([write, timeout]);
+  await withTimeout(write);
 }
 
 // ---------- Form helpers ----------

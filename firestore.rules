@@ -2,6 +2,15 @@ rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
 
+    // Participant counter: anyone can read it, and it can only go up by exactly 1.
+    match /meta/counter {
+      allow get: if true;
+      allow create: if request.resource.data.keys().hasOnly(['count'])
+                    && request.resource.data.count == 1;
+      allow update: if request.resource.data.keys().hasOnly(['count'])
+                    && request.resource.data.count == resource.data.count + 1;
+    }
+
     // Participants can write their own document but never read, list or delete data.
     match /participants/{uid} {
       allow create, update: if uid.matches('^[0-9]+$')
